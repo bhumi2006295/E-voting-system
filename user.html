@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Voting Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Welcome to eVoting</h2>
+    <p>Choose your candidate:</p>
+
+    <button class="voteBtn" data-candidate="Candidate A">Vote Candidate A</button>
+    <button class="voteBtn" data-candidate="Candidate B">Vote Candidate B</button>
+    <button class="voteBtn" data-candidate="Candidate C">Vote Candidate C</button>
+
+    <p id="status"></p>
+    <button id="logoutBtn">Logout</button>
+  </div>
+<script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-firestore-compat.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
